@@ -1,0 +1,914 @@
+@font-face {
+    font-family: regular;
+    src: url("./match-font-family/HvDTrial_Match-Regular-BF6490ff5e225e2.otf");
+}
+
+@font-face {
+    font-family: mediumm;
+    src: url("./match-font-family/HvDTrial_Match-Medium-BF6490ff5da61e6.otf");
+}
+
+@font-face {
+    font-family: boldd;
+    src: url("./match-font-family/HvDTrial_Match-Bold-BF6490ff5e02866.otf");
+}
+
+:root {
+    --default-font: 'regular';
+
+    --dark-first: #061E29;
+    --dark-second: #153b4d;
+    --hover-dark-button: #18465c;
+    --dark-third: #5F9598;
+    --dark-third-hover: #4e7a7c;
+    --dark-fourth: #F3F4F4;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    -webkit-box-sizing: border-box;
+            box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+#main {
+    height: 100%;
+    width: 100%;
+    background-color: #222;
+    font-family: regular;
+    color: var(--dark-fourth);
+}
+
+nav{
+    margin-bottom: 2rem;
+    background-color: var(--dark-second);
+    padding: 1rem 3rem;
+    border-radius: 10px;
+    .nav-cont{
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: flex;
+        -webkit-box-pack: justify;
+            -ms-flex-pack: justify;
+                justify-content: space-between;
+        -webkit-box-align: center;
+            -ms-flex-align: center;
+                align-items: center;
+        button{
+            padding: 1rem 1.5rem;
+            border: none;
+            font-size: 1.1rem;
+            border-radius: 10px;
+            background-color: var(--dark-third);
+            cursor: pointer;
+            -webkit-transition: all 0.3s ease;
+            -o-transition: all 0.3s ease;
+            transition: all 0.3s ease;
+        }
+        button:hover{
+            background-color: var(--dark-third-hover);
+        }
+        button:active{
+            scale: .97;
+        }
+    };
+}
+
+.allElem-cont{
+    height: 100%;
+    width: 100%;
+    padding: 3rem;
+    background-color: var(--dark-first);
+    position: absolute;
+    overflow: hidden;
+    header{
+        height: 45%;
+        width: 100%;
+        background-color: var(--dark-second);
+        margin-bottom: 2rem;
+        border-radius: 15px;
+        padding: 3rem;
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: flex;
+        -webkit-box-align: center;
+            -ms-flex-align: center;
+                align-items: center;
+        -webkit-box-pack: justify;
+            -ms-flex-pack: justify;
+                justify-content: space-between;
+        background: url(./Images/statsBackground.jpg);
+        background-position: bottom;
+        background-size: cover;
+        color: white;
+        .header-left{
+            .date{
+                margin-bottom: 4rem;
+                font-size: 3rem;
+            }
+            h4{
+                font-size: 5rem;
+            }
+        }
+        .header-right{
+            h2{
+                font-size: 5rem;
+            }
+            h3{
+                font-size: 1.5rem;
+            }
+            h4{
+                font-size: 2.2rem;
+            }
+        }
+    }
+}
+
+section.allElems {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-negative: 1;
+        flex-shrink: 1;
+    -webkit-box-align: start;
+        -ms-flex-align: start;
+            align-items: flex-start;
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+    gap: 2rem;
+
+    .elem {
+        background-color: var(--dark-third);
+        height: -webkit-fit-content;
+        height: -moz-fit-content;
+        height: fit-content;
+        padding: 1.5rem 1rem;
+        border-radius: 10px;
+        font-size: 3rem;
+        height: 300px;
+        width: 250px;
+        color: var(--dark-first);
+        -webkit-user-select: none;
+           -moz-user-select: none;
+            -ms-user-select: none;
+                user-select: none;
+        -webkit-transition: all ease .5s;
+        -o-transition: all ease .5s;
+        transition: all ease .5s;
+        text-align: center;
+        cursor: pointer;
+    }
+
+    .elem:active {
+        scale: 0.97;
+    }
+
+    .elem:nth-child(1) {
+        background-image: url(./Images/todo.jpg);
+        background-position: center;
+        background-size: cover;
+    }
+
+    .elem:nth-child(2) {
+        background-image: url(./Images/dailyplanner.jpg);
+        background-position: center;
+        background-size: cover;
+    }
+
+    .elem:nth-child(3) {
+        background-image: url(./Images/motivation.jpg);
+        background-position: center;
+        background-size: cover;
+    }
+
+    .elem:nth-child(4) {
+        background-image: url(./Images/pomodoro.jpg);
+        background-position: center;
+        background-size: cover;
+    }
+
+    .elem:nth-child(5) {
+        background-image: url(./Images/goals.jpg);
+        background-position: center;
+        background-size: cover;
+    }
+}
+
+.bigElem {
+    display: none;
+    height: 100%;
+    width: 100%;
+    color: var(--dark-fourth);
+    border: 1px solid black;
+    background-color: var(--dark-first);
+    position: absolute;
+    padding: 2rem 3rem;
+
+    h1 {
+        font-size: 4rem;
+    }
+
+    .back {
+        position: absolute;
+        right: 3%;
+        top: 4%;
+        font-size: 2.5rem;
+        padding: 0.5rem 1.5rem;
+        border-radius: 10px;
+        border: none;
+        background-color: var(--dark-second);
+        color: var(--dark-fourth);
+        cursor: pointer;
+        -webkit-transition: all ease .25s;
+        -o-transition: all ease .25s;
+        transition: all ease .25s;
+    }
+
+    .back:hover {
+        background-color: var(--hover-dark-button);
+    }
+
+    .back:active {
+        background-color: var(--dark-second);
+    }
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background-color: var(--dark-first);
+    overflow: auto;
+}
+
+/* the draggable part */
+::-webkit-scrollbar-thumb {
+    background-color: var(--dark-third);
+    border-radius: 10px;
+    cursor: -webkit-grab;
+    cursor: grab;
+}
+
+/* thumb on hover */
+::-webkit-scrollbar-thumb:hover {
+    background-color: var(--dark-third-hover);
+}
+
+::-webkit-scrollbar-thumb:active {
+    cursor: -webkit-grabbing;
+    cursor: grabbing;
+}
+
+.todoPage {
+    color: var(--dark-fourth);
+
+    .todo-mainCont {
+        height: 85%;
+        width: 100%;
+        margin-top: 2rem;
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: flex;
+        gap: 1.5rem;
+        font-size: 1.3rem;
+
+        .addTask {
+            width: 35%;
+            background-color: var(--dark-second);
+            border-radius: 15px;
+            padding: 2rem;
+
+            form {
+                display: -webkit-box;
+                display: -ms-flexbox;
+                display: flex;
+                -webkit-box-orient: vertical;
+                -webkit-box-direction: normal;
+                    -ms-flex-direction: column;
+                        flex-direction: column;
+                -webkit-box-align: start;
+                    -ms-flex-align: start;
+                        align-items: flex-start;
+                -webkit-box-pack: center;
+                    -ms-flex-pack: center;
+                        justify-content: center;
+                gap: 2rem;
+                height: 100%;
+                width: 100%;
+
+                #task-input {
+                    width: 100%;
+                    padding: 1rem;
+                    font-size: 1.4rem;
+                    font-family: var(--default-font);
+                    outline: none;
+                    border-radius: 10px;
+                    border: none;
+                    background-color: var(--dark-first);
+                    color: var(--dark-fourth);
+                }
+
+                #task-desc {
+                    width: 100%;
+                    padding: 1rem;
+                    font-size: 1.4rem;
+                    font-family: var(--default-font);
+                    height: 300px;
+                    outline: none;
+                    border-radius: 10px;
+                    border: none;
+                    background-color: var(--dark-first);
+                    color: var(--dark-fourth);
+                }
+
+                .checkbox-cont {
+                    display: -webkit-box;
+                    display: -ms-flexbox;
+                    display: flex;
+                    gap: 10px;
+                    -webkit-box-align: center;
+                        -ms-flex-align: center;
+                            align-items: center;
+
+                    input {
+                        scale: 1.2;
+                    }
+
+                    label {
+                        -webkit-user-select: none;
+                           -moz-user-select: none;
+                            -ms-user-select: none;
+                                user-select: none;
+                        margin-top: 4px;
+                    }
+                }
+
+                button.add_task_btn {
+                    padding: 1rem 1.5rem;
+                    font-size: 1.4rem;
+                    background-color: var(--dark-third);
+                    width: 100%;
+                    text-align: center;
+                    border-radius: 10px;
+                    -webkit-user-select: none;
+                       -moz-user-select: none;
+                        -ms-user-select: none;
+                            user-select: none;
+                    cursor: pointer;
+                    -webkit-transition: all .4s;
+                    -o-transition: all .4s;
+                    transition: all .4s;
+                    border: none;
+                    font-family: regular;
+                }
+
+                .add_task_btn:hover {
+                    background-color: var(--dark-third-hover);
+                }
+
+                .add_task_btn:active {
+                    scale: 0.97;
+                }
+            }
+        }
+
+
+        .allTasks {
+            width: 65%;
+            background-color: var(--dark-second);
+            border-radius: 15px;
+            display: -webkit-box;
+            display: -ms-flexbox;
+            display: flex;
+            -webkit-box-orient: vertical;
+            -webkit-box-direction: normal;
+                -ms-flex-direction: column;
+                    flex-direction: column;
+            -webkit-box-align: baseline;
+                -ms-flex-align: baseline;
+                    align-items: baseline;
+            gap: 2rem;
+            padding: 3rem;
+            overflow: auto;
+
+            .task {
+                display: -webkit-box;
+                display: -ms-flexbox;
+                display: flex;
+                -webkit-box-pack: justify;
+                    -ms-flex-pack: justify;
+                        justify-content: space-between;
+                -webkit-box-align: center;
+                    -ms-flex-align: center;
+                        align-items: center;
+                width: 100%;
+                background-color: var(--dark-first);
+                padding: 1.3rem 2rem;
+                border-radius: 10px;
+
+                .task-cont {
+                    display: -webkit-box;
+                    display: -ms-flexbox;
+                    display: flex;
+                    -webkit-box-orient: vertical;
+                    -webkit-box-direction: normal;
+                        -ms-flex-direction: column;
+                            flex-direction: column;
+
+                    .task-desc {
+                        max-height: 0;
+                        overflow: hidden;
+                        font-size: 12px;
+                        color: rgba(255, 255, 255, 0.71);
+                        padding-right: 1rem;
+                        opacity: 0;
+
+                        -webkit-transition:
+                            max-height 0.7s ease;
+
+                        -o-transition:
+                            max-height 0.7s ease;
+
+                        transition:
+                            max-height 0.7s ease;
+                    }
+
+                    .task-desc.active {
+                        max-height: 500px;
+                        margin-top: 2rem;
+
+                        opacity: 1;
+                    }
+                }
+
+                .taskName {
+                    margin-top: 3px;
+                    font-size: 1.5rem;
+                    display: -webkit-box;
+                    display: -ms-flexbox;
+                    display: flex;
+                    -webkit-box-pack: center;
+                        -ms-flex-pack: center;
+                            justify-content: center;
+                    gap: 10px;
+                    -ms-flex-item-align: start;
+                        align-self: flex-start;
+                    -webkit-box-align: center;
+                        -ms-flex-align: center;
+                            align-items: center;
+
+                    .true {
+                        font-size: 10px;
+                        background-color: rgb(210, 40, 40);
+                        padding: 2px 4px;
+                        border-radius: 10px;
+                        height: -webkit-fit-content;
+                        height: -moz-fit-content;
+                        height: fit-content;
+                        margin-top: 3px;
+                    }
+
+                    .false {
+                        display: none;
+                    }
+
+                    .desc-active {
+                        height: -webkit-fit-content;
+                        height: -moz-fit-content;
+                        height: fit-content;
+                        width: -webkit-fit-content;
+                        width: -moz-fit-content;
+                        width: fit-content;
+                        -webkit-transition: all 0.35s ease-in;
+                        -o-transition: all 0.35s ease-in;
+                        transition: all 0.35s ease-in;
+                    }
+                }
+
+                .taskDone {
+                    padding: .7rem 1.2rem;
+                    font-size: 15px;
+                    background-color: cornflowerblue;
+                    border-radius: 7px;
+                    border: none;
+                    cursor: pointer;
+                    font-family: boldd;
+                    display: -webkit-box;
+                    display: -ms-flexbox;
+                    display: flex;
+                    -webkit-box-align: center;
+                        -ms-flex-align: center;
+                            align-items: center;
+                    -ms-flex-item-align: start;
+                        align-self: flex-start;
+                    -webkit-user-select: none;
+                       -moz-user-select: none;
+                        -ms-user-select: none;
+                            user-select: none;
+                    -ms-flex-negative: 0;
+                        flex-shrink: 0;
+                }
+
+                .taskDone:active {
+                    scale: .99;
+                }
+            }
+        }
+    }
+}
+
+.dailyPage {
+    color: var(--dark-fourth);
+
+    .planner-mainCont {
+        height: 85%;
+        width: 100%;
+        margin-top: 2rem;
+        display: -ms-grid;
+        display: grid;
+        -ms-grid-columns: 1fr 1.5rem 1fr;
+        grid-template-columns: 1fr 1fr;
+        gap: 1.5rem;
+        font-size: 1.3rem;
+        background-color: var(--dark-second);
+        border-radius: 15px;
+        padding: 3rem;
+        overflow: auto;
+
+        .plan-hour {
+            background-color: var(--dark-first);
+            display: -webkit-box;
+            display: -ms-flexbox;
+            display: flex;
+            height: -webkit-fit-content;
+            height: -moz-fit-content;
+            height: fit-content;
+            width: 100%;
+            position: relative;
+            border-radius: 10px;
+
+            p {
+                position: absolute;
+                top: 10%;
+                left: 2%;
+                font-size: 15px;
+                color: rgb(123, 164, 40);
+            }
+
+            input {
+                width: 100%;
+                height: 100%;
+                padding: 1.6rem 1.5rem;
+                background-color: var(--dark-first);
+                border: none;
+                font-size: 18px;
+                color: var(--dark-fourth);
+                outline: none;
+                border-radius: 10px;
+                margin-top: 10px;
+            }
+        }
+    }
+}
+
+.motivationalPage {
+
+    .motivation-maincont {
+        min-height: 400px;
+        width: 70%;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        -webkit-transform: translate(-50%, -50%);
+            -ms-transform: translate(-50%, -50%);
+                transform: translate(-50%, -50%);
+        border-radius: 50px;
+    }
+
+    .motivation-maincont::after {
+        content: '';
+        height: 100%;
+        width: 100%;
+        position: absolute;
+        border-radius: 50px;
+        background-color: var(--dark-third);
+        scale: 1.1;
+        z-index: 4;
+        -webkit-filter: blur(200px);
+                filter: blur(200px);
+    }
+
+    .motivation-wrapper {
+        z-index: 5;
+        width: 100%;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        -webkit-transform: translate(-50%, -50%);
+            -ms-transform: translate(-50%, -50%);
+                transform: translate(-50%, -50%);
+        background-color: var(--dark-second);
+        padding: 1rem;
+        border-radius: 35px;
+
+        .mot-top {
+            padding: 2rem;
+            background-color: var(--dark-first);
+            border-radius: 25px;
+            width: -webkit-fit-content;
+            width: -moz-fit-content;
+            width: fit-content;
+
+            h2 {
+                font-size: 3rem;
+                font-weight: 500;
+            }
+        }
+
+        .mot-img {
+            position: absolute;
+            top: 3%;
+            right: 5%;
+
+            img {
+                opacity: 0.4;
+            }
+        }
+
+        .motivationQuote {
+            margin-top: 2rem;
+            padding: 2rem;
+            font-size: 4rem;
+        }
+
+        .motivationAuthor {
+            padding: 1rem 2rem;
+            text-align: right;
+
+            p {
+                padding-right: 1.5rem;
+                font-family: regular;
+                font-size: 2rem;
+                font-style: italic;
+            }
+        }
+    }
+}
+
+.pomoPage {
+
+    .pomo-timer {
+        position: absolute;
+        top: 45%;
+        left: 50%;
+        -webkit-transform: translate(-50%, -50%);
+            -ms-transform: translate(-50%, -50%);
+                transform: translate(-50%, -50%);
+        text-align: center;
+
+        h3 {
+            font-size: 2rem;
+            color: black;
+            background-color: var(--dark-second);
+            width: -webkit-fit-content;
+            width: -moz-fit-content;
+            width: fit-content;
+            padding: 1rem 2rem;
+            margin: auto;
+            border-radius: 5px;
+            background-color: rgb(175, 40, 40);
+        }
+
+        h1 {
+            font-size: 10rem;
+        }
+
+        .buttons-pomo {
+            -webkit-user-select: none;
+               -moz-user-select: none;
+                -ms-user-select: none;
+                    user-select: none;
+            display: -webkit-box;
+            display: -ms-flexbox;
+            display: flex;
+            -webkit-box-align: center;
+                -ms-flex-align: center;
+                    align-items: center;
+            -webkit-box-pack: center;
+                -ms-flex-pack: center;
+                    justify-content: center;
+            gap: 1.5rem;
+
+            button {
+                display: -webkit-box;
+                display: -ms-flexbox;
+                display: flex;
+                -webkit-box-align: center;
+                    -ms-flex-align: center;
+                        align-items: center;
+                -webkit-box-pack: center;
+                    -ms-flex-pack: center;
+                        justify-content: center;
+                line-height: 1;
+                padding: 1rem 2rem;
+                font-size: 1.5rem;
+                border: 1px solid white;
+                background-color: var(--dark-second);
+                color: white;
+                border-radius: 10px;
+                -webkit-box-shadow: 3px 3px 0 white;
+                        box-shadow: 3px 3px 0 white;
+                font-family: regular;
+                -webkit-transition: -webkit-box-shadow 0.3s ease-out;
+                transition: -webkit-box-shadow 0.3s ease-out;
+                -o-transition: box-shadow 0.3s ease-out;
+                transition: box-shadow 0.3s ease-out;
+                transition: box-shadow 0.3s ease-out, -webkit-box-shadow 0.3s ease-out;
+                cursor: pointer;
+            }
+
+            button:hover {
+                -webkit-box-shadow: -1px -1px 0 white;
+                        box-shadow: -1px -1px 0 white;
+            }
+
+            button:active {
+                scale: .95;
+            }
+        }
+    }
+}
+
+.goalsPage {
+    .overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        height: 100%;
+        width: 100%;
+        background-color: rgba(0, 0, 0, 0.6);
+        z-index: 5;
+        display: none;
+    }
+
+    .goal-popup {
+        width: 60%;
+        min-height: 30%;
+        background-color: var(--dark-second);
+        position: relative;
+        top: 50%;
+        left: 50%;
+        -webkit-transform: translate(-50%, -50%);
+            -ms-transform: translate(-50%, -50%);
+                transform: translate(-50%, -50%);
+        z-index: 10;
+        border-radius: 15px;
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: flex;
+        -webkit-box-orient: vertical;
+        -webkit-box-direction: normal;
+            -ms-flex-direction: column;
+                flex-direction: column;
+        -webkit-box-pack: center;
+            -ms-flex-pack: center;
+                justify-content: center;
+        -webkit-box-align: center;
+            -ms-flex-align: center;
+                align-items: center;
+        padding: 2rem;
+        gap: 3rem;
+        display: none;
+
+        .goalInput {
+            font-family: regular;
+            width: 100%;
+            padding: 1.7rem 1rem;
+            font-size: 1.8rem;
+            outline: none;
+            border-radius: 10px;
+        }
+
+        .popup-btns {
+            display: -webkit-box;
+            display: -ms-flexbox;
+            display: flex;
+            width: 100%;
+            padding: 0 2rem;
+            gap: 1rem;
+        }
+
+        button {
+            width: 50%;
+            font-family: regular;
+            padding: 1.3rem 2.3rem;
+            font-size: 1.6rem;
+            border-radius: 10px;
+            cursor: pointer;
+            border: none;
+        }
+
+        button:nth-child(1) {
+            background-color: black;
+            color: white;
+        }
+
+        button:nth-child(2) {
+            background-color: rgb(185, 184, 184);
+        }
+
+        button:active {
+            scale: .97;
+        }
+    }
+
+    .goal-cont {
+        height: 85%;
+        width: 100%;
+        margin-top: 2rem;
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: flex;
+        gap: 2rem;
+        -ms-flex-wrap: wrap;
+            flex-wrap: wrap;
+
+        .card {
+            height: 380px;
+            width: 300px;
+            background-color: var(--dark-second);
+            border-radius: 10px;
+        }
+
+        .primary-card {
+            display: -webkit-box;
+            display: -ms-flexbox;
+            display: flex;
+            -webkit-box-orient: vertical;
+            -webkit-box-direction: normal;
+                -ms-flex-direction: column;
+                    flex-direction: column;
+            -webkit-box-pack: center;
+                -ms-flex-pack: center;
+                    justify-content: center;
+            -webkit-box-align: center;
+                -ms-flex-align: center;
+                    align-items: center;
+            gap: 1rem;
+            cursor: pointer;
+
+            i {
+                font-size: 3rem;
+                font-family: boldd;
+            }
+
+            .add-text {
+                font-size: 2rem;
+                font-family: boldd;
+
+            }
+        }
+    }
+
+    .goal-card {
+        padding: 3rem;
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: flex;
+        -webkit-box-orient: vertical;
+        -webkit-box-direction: normal;
+            -ms-flex-direction: column;
+                flex-direction: column;
+        -webkit-box-align: center;
+            -ms-flex-align: center;
+                align-items: center;
+        overflow: auto;
+        -webkit-box-pack: space-evenly;
+            -ms-flex-pack: space-evenly;
+                justify-content: space-evenly;
+
+        p {
+            font-size: 2rem;
+            word-break: break-word;
+        }
+
+        .delete-goal {
+            margin: auto;
+            background: none;
+            border: none;
+            color: rgb(175, 40, 40);
+            font-size: 2rem;
+            cursor: pointer;
+            -ms-flex-item-align: end;
+                align-self: flex-end;
+        }
+    }
+}

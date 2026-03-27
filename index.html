@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet" />
+</head>
+
+<body>
+    <div id="main">
+        <div class="allElem-cont">
+            <nav>
+                <div class="nav-cont">
+                    <h2>Productivity Dashboard</h2>
+                    <button class="themeChanger">Change Theme</button>
+                </div>
+            </nav>
+            <header>
+                <div class="header-left">
+                    <h2 class="date"></h2>
+                    <h4 class="time"></h4>
+                    <h4 class="city"></h4>
+                </div>
+                <div class="header-right">
+                    <h2 class="temperature"></h2>
+                    <h4 class="weather"></h4>
+                    <h3 class="humidity"></h3>
+                    <h3 class="wind"></h3>
+                </div>
+            </header>
+            <section class="allElems">
+                <div class="todo elem" id="0">
+                    To Do List
+                </div>
+                <div class="daily elem" id="1">
+                    Daily Planner
+                </div>
+                <div class="motivation elem" id="2">
+                    Motivation
+                </div>
+                <div class="pomo elem" id="3">
+                    Pomodoro
+                </div>
+                <div class="dailyGoals elem" id="4">
+                    Daily Goals
+                </div>
+            </section>
+        </div>
+
+        <section class="todoPage bigElem">
+            <button class="back"><i class="ri-arrow-go-back-line"></i></button>
+            <h1>Your Personalized Task List</h1>
+            <div class="todo-mainCont">
+                <div class="addTask">
+                    <form>
+                        <input type="text" name="" id="task-input" placeholder="Enter the Task" required>
+                        <textarea name="" id="task-desc" placeholder="Task Descreption"></textarea>
+                        <div class="checkbox-cont">
+                            <input type="checkbox" name="important1" id="important1">
+                            <label for="important1">Mark as Important</label>
+                        </div>
+                        <button class="add_task_btn">Add Task</button>
+                    </form>
+                </div>
+                <div class="allTasks">
+                </div>
+            </div>
+        </section>
+
+        <section class="dailyPage bigElem">
+            <button class="back"><i class="ri-arrow-go-back-line"></i></button>
+            <h1>Plan Your Day</h1>
+            <div class="planner-mainCont">
+
+            </div>
+        </section>
+
+        <section class="motivationalPage bigElem">
+            <button class="back"><i class="ri-arrow-go-back-line"></i></button>
+            <h1>Motivational Quotes</h1>
+            <div class="motivation-maincont">
+                <div class="motivation-wrapper">
+                    <div class="mot-top">
+                        <h2>Quote of the Day</h2>
+                    </div>
+                    <div class="mot-img">
+                        <img src="./Images/quote.png" alt="">
+                    </div>
+                    <div class="motivationQuote">
+                        <p></p>
+                    </div>
+                    <div class="motivationAuthor">
+                        <p></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="pomoPage bigElem">
+            <button class="back"><i class="ri-arrow-go-back-line"></i></button>
+            <h1>Pomodoro</h1>
+            <div class="pomo-timer">
+                <h3>Work</h3>
+                <h1></h1>
+                <div class="buttons-pomo">
+                    <button class="start-timer">Start</button>
+                    <button class="end-timer">End</button>
+                    <button class="reset-timer">Reset</button>
+                </div>
+            </div>
+        </section>
+        <section class="goalsPage bigElem">
+            <button class="back"><i class="ri-arrow-go-back-line"></i></button>
+            <div class="overlay"></div>
+            <div class="goal-popup">
+                <input type="text" class="goalInput" placeholder="Add your goal">
+                <div class="popup-btns">
+                    <button class="addGoal">Add</button>
+                    <button class="cancelGoal">Cancel</button>
+                </div>
+            </div>
+            <h1>Daily Goals</h1>
+            <div class="goal-cont">
+                <div class="card primary-card">
+                    <div class="add-btn"><i class="ri-add-large-line"></i></div>
+                    <div class="add-text">Add a Goal</div>
+                </div>
+            </div>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
